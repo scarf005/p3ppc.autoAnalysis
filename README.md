@@ -5,14 +5,14 @@ analysis screen shows its affinities without waiting for the navigator.
 
 ## Config
 
-| Option             | Default | Effect                                              |
-| ------------------ | ------- | --------------------------------------------------- |
-| Analyse On Victory | on      | Marks every enemy in a battle you win as analysed. |
+| Option             | Default | Effect                                                        |
+| ------------------ | ------- | ------------------------------------------------------------- |
+| Analyse On Victory | on      | Marks every enemy you defeat in a battle you win as analysed. |
 
 ## How it works
 
-The navigator's analysis sets game flag `0x3240 + enemy id`. The mod hooks the creation of the battle result screen,
-which only happens after a win, and sets that flag for each enemy unit of the battle.
+The navigator's analysis sets game flag `0x3240 + enemy id`. The mod records each enemy whose defeat awards experience,
+then sets that flag for them when the battle result screen is created, which only happens after a win.
 
 ## Build
 
