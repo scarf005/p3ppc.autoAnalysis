@@ -17,5 +17,5 @@
   "ModDependencies": [ "reloaded.sharedlib.hooks", "Reloaded.Memory.SigScan.ReloadedII" ],
   "OptionalDependencies": [],
   "SupportedAppId": [ "p3p.exe" ],
-  "ProjectUrl": ""
+  "ProjectUrl": "https://github.com/scarf005/p3ppc.autoAnalysis"
 }
