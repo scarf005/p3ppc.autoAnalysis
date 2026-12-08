@@ -1,7 +1,16 @@
 # Auto Analysis
 
-Reloaded-II mod for Persona 3 Portable (Steam): when you win a battle, every enemy in it counts as analysed, so the
-analysis screen shows its affinities without waiting for the navigator.
+Reloaded-II mod for Persona 3 Portable (Steam). When you win a battle, every enemy you defeated in it counts as
+analysed. The analysis screen then shows its affinities, so you do not need to wait for the navigator.
+
+## Install
+
+1. Install [Reloaded-II](https://github.com/Reloaded-Project/Reloaded-II/releases/latest) and add `P3P.exe` to it.
+2. Drag the mod archive into Reloaded-II.
+3. Enable **Auto Analysis** for P3P and start the game from Reloaded-II.
+
+The mod needs the Reloaded Hooks (`reloaded.sharedlib.hooks`) and Memory SigScan (`Reloaded.Memory.SigScan.ReloadedII`)
+library mods.
 
 ## Config
 
@@ -11,8 +20,8 @@ analysis screen shows its affinities without waiting for the navigator.
 
 ## How it works
 
-The navigator's analysis sets game flag `0x3240 + enemy id`. The mod records each enemy whose defeat awards experience,
-then sets that flag for them when the battle result screen is created, which only happens after a win.
+The navigator's analysis sets game flag `0x3240 + enemy id`. The mod records each enemy whose defeat gives exp. When the
+game builds the battle result screen, which happens only after a win, the mod sets the flag for those enemies.
 
 ## Build
 
